@@ -1,7 +1,15 @@
 {
   "Map HP": "海域 HP ゲージ",
-  "Click Sortie to get infromation": "出撃ボタンをクリックすることでデータを表示します",
+  "Click Sortie to get information": "出撃ボタンをクリックすることでデータを表示します",
   "Show cleared EO map": "攻略完了のマップを表示します",
+  "No map gauges to display": "表示できる HP ゲージはありません",
+  "Unknown": "不明",
+  "Event": "イベント",
+  "Extra": "EO",
+  "SP Normal": "SP 通常",
+  "Normal": "通常",
+  "TP": "輸送",
+  "Cleared": "攻略済",
   "debuffMessage": "ギミック解除成功しました！",
   "debuffMessage_port": "母港：ギミック解除成功しました！",
   "debuffMessage_battleresult": "戦闘結果：ギミック解除成功しました！",
@@ -9,6 +17,10 @@
   "Map debuff": "ギミック解除",
   "Last update": "最終更新時刻",
   "Threshold": "しきい値",
+  "Threshold {{value}}": "しきい値 {{value}}",
+  "Set threshold for {{map}}": "{{map}} のしきい値を設定",
+  "Save": "保存",
+  "Clear": "クリア",
   "Last dance": "ラストダンス",
-  "Map HP for {{map}} below threshold, please pay attention": "しきい値以下の {{map}} の HP、注意してください"
+  "Map HP for {{map}} below threshold, please pay attention": "海域 {{map}} の HP がしきい値以下です、注意してください"
 }

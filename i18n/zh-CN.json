@@ -1,7 +1,15 @@
 {
   "Map HP": "海域血量",
-  "Click Sortie to get infromation": "点击出击后才能获得数据",
+  "Click Sortie to get information": "点击出击后才能获得数据",
   "Show cleared EO map": "显示已攻略 EX 图",
+  "No map gauges to display": "暂无可显示的血条",
+  "Unknown": "未知",
+  "Event": "活动",
+  "Extra": "EX",
+  "SP Normal": "SP 常规",
+  "Normal": "常规",
+  "TP": "运输",
+  "Cleared": "已攻略",
   "debuffMessage": "削弱效果已启动！",
   "debuffMessage_port": "母港：削弱效果已启动！",
   "debuffMessage_battleresult": "战斗结算：削弱效果已启动！",
@@ -9,6 +17,10 @@
   "Map debuff": "海域削弱",
   "Last update": "上次更新时间",
   "Threshold": "阈值",
+  "Threshold {{value}}": "阈值 {{value}}",
+  "Set threshold for {{map}}": "设置 {{map}} 的阈值",
+  "Save": "保存",
+  "Clear": "清除",
   "Last dance": "斩杀预警",
   "Map HP for {{map}} below threshold, please pay attention": "海域 {{map}} 血量低于设置阈值，请注意"
 }

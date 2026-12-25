@@ -1,9 +1,26 @@
 {
   "Map HP": "Map HP",
-  "Click Sortie to get infromation": "Click Sortie to get infromation",
+  "Click Sortie to get information": "Click Sortie to get information",
   "Show cleared EO map": "Show cleared EO map",
+  "No map gauges to display": "No map gauges to display",
+  "Unknown": "Unknown",
+  "Event": "Event",
+  "Extra": "Extra",
+  "SP Normal": "SP Normal",
+  "Normal": "Normal",
+  "TP": "TP",
+  "Cleared": "Cleared",
+  "debuffMessage": "Debuff mechanism has taken effect!",
   "debuffMessage_port": "Port: Debuff mechanism has taken effect!",
   "debuffMessage_battleresult": "Battle Result: Debuff mechanism has taken effect!",
   "debuffMessage_airdefense": "Air Defense: Debuff mechanism has taken effect!",
-  "debuffMessage": "Debuff mechanism has taken effect!"
+  "Map debuff": "Map debuff",
+  "Last update": "Last update",
+  "Threshold": "Threshold",
+  "Threshold {{value}}": "Threshold {{value}}",
+  "Set threshold for {{map}}": "Set threshold for {{map}}",
+  "Save": "Save",
+  "Clear": "Clear",
+  "Last dance": "Last dance",
+  "Map HP for {{map}} below threshold, please pay attention": "Map HP for {{map}} is at or below threshold, please pay attention"
 }
