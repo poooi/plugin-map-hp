@@ -14,6 +14,7 @@ import {
   getHpStyle,
   getMapType,
 } from '../src/utils'
+import { hexToRgba } from '../src/views/styles'
 
 afterEach(() => {
   clearTimestampCache()
@@ -77,6 +78,14 @@ describe('map classification and formatting utilities', () => {
     expect(first).toBeTruthy()
     expect(second).toBeTruthy()
     expect(spy).toHaveBeenCalledTimes(1)
+  })
+
+  it('converts hex colors to rgba without polished', () => {
+    expect(hexToRgba('#abc', 0.5)).toBe('rgba(170, 187, 204, 0.5)')
+    expect(hexToRgba('#5f6b7c', 0.35)).toBe('rgba(95, 107, 124, 0.35)')
+    expect(hexToRgba('#000000', 2)).toBe('rgba(0, 0, 0, 1)')
+    expect(hexToRgba('#000000', -1)).toBe('rgba(0, 0, 0, 0)')
+    expect(hexToRgba('var(--poi-red)', 0.5)).toBe('var(--poi-red)')
   })
 
   it('reads nested and flat dotted config values safely', () => {
